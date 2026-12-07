@@ -7,3 +7,4 @@
 - Every number must match the project's own README or live site. Check it there; don't round or invent.
 - Each bullet: bold repo link, one or two plain sentences on what it does and the key result, then the live-site link in parentheses.
 - No build step. Check the render on GitHub after pushing.
+- The social media data story (Fourteen Years of Being Fed) is on the portfolio but deliberately NOT in this README (privacy). Don't add it.
